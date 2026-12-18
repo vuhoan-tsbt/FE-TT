@@ -1,0 +1,17 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+*.local
+
+# Env files
+.env
+.env.*
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
